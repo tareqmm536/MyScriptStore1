@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر السكربتات الاحترافي | Script Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0f172a] text-white font-sans">
+
+    <nav class="flex justify-between items-center p-6 bg-[#1e293b] shadow-xl">
+        <h1 class="text-2xl font-black text-blue-500 tracking-tighter">SCRIPT<span class="text-white">STORE</span></h1>
+        <div class="space-x-4 space-x-reverse">
+            <input type="text" id="searchInput" placeholder="ابحث عن سكربت..." class="bg-[#0f172a] border border-gray-700 px-4 py-2 rounded-lg focus:outline-none focus:border-blue-500">
+        </div>
+    </nav>
+
+    <main class="container mx-auto mt-10 p-4">
+        <h2 class="text-3xl font-bold mb-8 border-r-4 border-blue-500 pr-4">أحدث السكربتات المضافة</h2>
+        <div id="scriptsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
